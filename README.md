@@ -37,3 +37,9 @@ Mutation dùng để thay đổi dữ liệu (thêm, sửa, xóa)
 
 Vì việc cập nhật giá sản phẩm là hành động thay đổi dữ liệu, nên cần sử dụng Mutation. Điều này đảm bảo đúng nguyên tắc hoạt động của GraphQL và giúp phân biệt rõ giữa thao tác đọc và ghi dữ liệu.
 
+## VIDEO NGẮN
+
+
+https://github.com/user-attachments/assets/322742bd-0e74-49a0-808f-c56d8d61e155
+
+
