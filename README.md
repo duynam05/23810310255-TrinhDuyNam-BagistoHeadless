@@ -40,6 +40,10 @@ Vì việc cập nhật giá sản phẩm là hành động thay đổi dữ li�
 ## VIDEO NGẮN
 
 
-https://github.com/user-attachments/assets/322742bd-0e74-49a0-808f-c56d8d61e155
+
+
+
+https://github.com/user-attachments/assets/f0041110-e7d0-4217-900a-cb0a709eaf77
+
 
 
